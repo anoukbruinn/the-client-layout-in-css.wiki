@@ -7,3 +7,7 @@ per layout heb ik een schets gemaakt in mijn notebook, daarbij heb ik de code er
 ![47D26CC3-A8C6-4C6F-BB62-FE8E9FACE415_1_105_c](https://user-images.githubusercontent.com/112856687/194825395-8dd92efa-e44d-4fac-a419-b59925874f74.jpeg)
 ![C631762C-22B1-4390-9BA1-E46443CB0651_1_105_c](https://user-images.githubusercontent.com/112856687/194825402-8238093c-8e9a-4b99-9986-6082656865fc.jpeg)
 
+naast de normale layouts heb ik ook 2 advanced layouts gemaakt. ik heb nummer 1 en 2 gemaakt.
+
+![F30C6B91-794F-44F9-A46A-C02FC5DB4747_1_105_c](https://user-images.githubusercontent.com/112856687/194832947-6e47ee42-6384-41cb-8f7f-aad8d7cec3ba.jpeg)
+
