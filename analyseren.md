@@ -1,0 +1,1 @@
+In de workshop hebben we hierover een uitleg gekregen. Daarmee ben ik begonnen precies hoe dit werd gezegde in de workshop, het forken van de opdracht voor de code die staat in githhub desktop. 
